@@ -1,0 +1,705 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Larissa C. L. Portfólio</title>
+<meta name="description" content="Portfólio de Larissa C. L.: diagramação de livros impressos e ebooks, revisão, capas e ilustração para autores independentes.">
+<meta property="og:title" content="Larissa C. L. · Portfólio">
+<meta property="og:description" content="Diagramação, revisão, capas e ilustração para autores independentes.">
+<meta property="og:image" content="capa-escolhida.jpg">
+<meta property="og:type" content="website">
+<style>:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,600;1,6..96,400;1,6..96,500&family=Literata:ital,opsz,wght@0,7..72,300;0,7..72,400;0,7..72,500;1,7..72,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: o site é lido como um livro aberto — sumário com fios pontilhados, capítulos com ornamento, ficha técnica de gráfica em cada projeto. */
+:root{
+  --paper:#f5efe3;      /* papel creme */
+  --paper-2:#ebe2d0;
+  --ink:#211c2e;        /* tinta índigo */
+  --ink-soft:#5e566a;
+  --rule:#d8ccb6;
+  --accent:#6f4a99;     /* violeta de capitular */
+  --gilt:#9a7428;       /* dourado de hot stamping */
+  --f-display:"Bodoni Moda", "Didot", "Bodoni 72", Georgia, serif;
+  --f-body:"Literata", "Iowan Old Style", Georgia, serif;
+  --f-mono:"IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
+  --measure:62ch;
+  --natal:#8a1d1b;      /* vermelho de Natal */
+  --natal-ink:#fbf3e6;
+  color-scheme:light;
+}
+
+*{box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);font-family:var(--f-body);font-size:1.05rem;line-height:1.65;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1040px;margin:0 auto}
+h1,h2,h3{font-family:var(--f-display);font-weight:400;text-wrap:balance;margin:0;line-height:1.1}
+p{margin:0}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:2px}
+.label{font-family:var(--f-mono);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-soft)}
+
+/* Cabeçalho corrido, como o running head de um miolo */
+.runhead{display:flex;justify-content:space-between;gap:16px;padding-block:20px 0;font-family:var(--f-body);font-style:italic;font-size:.85rem;color:var(--ink-soft);border-bottom:1px solid var(--rule);padding-bottom:10px}
+
+/* Folha de rosto */
+.rosto{padding-block:clamp(56px,10vw,120px) clamp(40px,7vw,80px);display:grid;gap:28px;text-align:center;justify-items:center}
+.rosto .kicker{color:var(--gilt)}
+.rosto h1{font-size:clamp(2.9rem,9vw,6.2rem);letter-spacing:-.01em}
+.rosto h1 em{font-style:italic;color:var(--accent)}
+.rosto .sub{font-size:clamp(1.05rem,2.4vw,1.3rem);max-width:34ch;color:var(--ink-soft)}
+.fleuron{font-family:var(--f-display);color:var(--gilt);font-size:1.4rem;letter-spacing:.6em;padding-left:.6em}
+
+/* Sumário com fios pontilhados */
+.sumario{max-width:520px;margin:0 auto;padding-block:8px 72px}
+.sumario h2{font-size:1.1rem;font-family:var(--f-mono);letter-spacing:.2em;text-transform:uppercase;text-align:center;margin-bottom:20px;color:var(--ink-soft)}
+.sumario ol{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.sumario a{display:flex;align-items:baseline;gap:10px;text-decoration:none;font-size:1.12rem}
+.sumario a span:first-child{font-family:var(--f-display);font-style:italic}
+.sumario a::after{content:"";order:1;flex:1;border-bottom:1.5px dotted var(--rule);transform:translateY(-4px)}
+.sumario a span:last-child{order:2;font-family:var(--f-mono);font-size:.8rem;color:var(--ink-soft);font-variant-numeric:tabular-nums}
+.sumario a:hover span:first-child{color:var(--accent)}
+
+/* Capítulos */
+section.cap{padding-block:64px;border-top:1px solid var(--rule);display:grid;gap:36px}
+.cap-head{display:grid;gap:12px;max-width:var(--measure)}
+.cap-head h2{font-size:clamp(2.1rem,5vw,3.2rem)}
+.cap-head p{color:var(--ink-soft)}
+.capitular::first-letter{font-family:var(--f-display);float:left;font-size:3.6em;line-height:.82;padding:.06em .1em 0 0;color:var(--accent)}
+
+/* Serviços */
+.servicos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:28px 32px}
+.serv{display:grid;gap:8px;align-content:start;padding-top:16px;border-top:2px solid var(--ink)}
+.serv h3{font-size:1.45rem}
+.serv p{color:var(--ink-soft);font-size:.98rem}
+.especiais{background:var(--paper-2);padding:28px clamp(20px,4vw,40px);border-radius:3px;display:grid;gap:16px}
+.especiais h3{font-size:1.5rem;font-style:italic}
+.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0}
+.chips li{font-family:var(--f-mono);font-size:.74rem;letter-spacing:.04em;padding:5px 10px;border:1px solid var(--rule);border-radius:99px;color:var(--ink)}
+
+/* Projetos */
+.projetos{display:grid;gap:56px}
+.proj{display:grid;grid-template-columns:minmax(0,200px) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:start}
+.proj:nth-child(even){grid-template-columns:minmax(0,1fr) minmax(0,200px)}
+.proj:nth-child(even) .livro{order:2}
+.proj-txt{display:grid;gap:14px;min-width:0}
+.proj-txt h3{font-size:clamp(1.6rem,3.6vw,2.2rem)}
+.proj-txt .autor{font-style:italic;color:var(--ink-soft)}
+.proj-txt > p{max-width:var(--measure)}
+.ficha{display:grid;grid-template-columns:auto 1fr;gap:4px 18px;margin:0;font-family:var(--f-mono);font-size:.8rem;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);padding-block:12px}
+.ficha dt{color:var(--ink-soft);text-transform:uppercase;letter-spacing:.1em;font-size:.68rem;padding-top:2px}
+.ficha dd{margin:0}
+@media (max-width:620px){
+  .proj,.proj:nth-child(even){grid-template-columns:1fr}
+  .proj:nth-child(even) .livro{order:0}
+  .livro{max-width:180px}
+}
+
+.proj.sem-capa{grid-template-columns:1fr}
+.paginas{grid-column:1/-1;order:3;margin:0;display:grid;gap:10px;min-width:0}
+.paginas img{width:100%;height:auto;display:block;border-radius:3px;box-shadow:0 12px 32px -16px rgba(20,10,40,.45)}
+.paginas figcaption{font-size:.9rem;font-style:italic;color:var(--ink-soft);max-width:var(--measure)}
+
+/* Mockups: livro aberto e leitor digital */
+.palco{display:grid;grid-template-columns:minmax(0,2.4fr) minmax(0,1fr);gap:clamp(24px,4vw,48px);align-items:end;background:var(--paper-2);border-radius:4px;padding:clamp(22px,4vw,48px) clamp(18px,4vw,48px) clamp(18px,3vw,32px)}
+.palco .item{display:grid;gap:14px;justify-items:center;min-width:0}
+.aberto{display:flex;width:100%;background:#2b2340;padding:6px;border-radius:4px;transform:perspective(1800px) rotateX(9deg);transform-origin:bottom;box-shadow:0 30px 40px -22px rgba(20,10,40,.6)}
+.aberto .pg{position:relative;flex:1;min-width:0;background:#fff}
+.aberto .pg img{display:block;width:100%;height:auto}
+.aberto .pg.esq{box-shadow:-2px 2px 0 #ece9f1,-4px 3px 0 #dcd7e4,-6px 4px 0 #e9e6ee}
+.aberto .pg.dir{box-shadow:2px 2px 0 #ece9f1,4px 3px 0 #dcd7e4,6px 4px 0 #e9e6ee}
+.aberto .pg::after{content:"";position:absolute;inset:0;pointer-events:none}
+.aberto .pg.esq::after{background:linear-gradient(to left,rgba(20,10,30,.28),rgba(20,10,30,.08) 7%,transparent 18%)}
+.aberto .pg.dir::after{background:linear-gradient(to right,rgba(20,10,30,.24),rgba(20,10,30,.06) 6%,transparent 16%)}
+.leitor{width:100%;max-width:240px;background:#1e1d22;border-radius:18px;padding:10% 8% 18%;box-shadow:0 26px 36px -20px rgba(0,0,0,.65),inset 0 0 0 1px rgba(255,255,255,.07),inset 0 2px 0 rgba(255,255,255,.05)}
+.tela{background:#fbfaf6;aspect-ratio:3/4;border-radius:2px;overflow:hidden}
+.tela img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.palco.so-impresso{grid-template-columns:1fr 1fr}
+.palco.leitores{grid-template-columns:repeat(4,minmax(0,1fr));align-items:start}
+.palco.leitores .label{text-align:center}
+@media (max-width:620px){.palco,.palco.so-impresso{grid-template-columns:1fr}.palco.leitores{grid-template-columns:1fr 1fr}.leitor{max-width:190px}}
+
+.proj.com-leitor{grid-template-columns:minmax(0,1fr) minmax(0,230px);align-items:center}
+.leitor-solo .tela{aspect-ratio:auto}
+.leitor-solo .tela img{height:auto}
+.leitor-solo{margin:0;display:grid;gap:12px;justify-items:center;background:var(--paper-2);border-radius:4px;padding:24px 20px 18px}
+@media (max-width:620px){.proj.com-leitor{grid-template-columns:1fr}.leitor-solo .leitor{max-width:200px}}
+
+/* Objeto-livro: capa tipográfica até a foto/mockup real entrar */
+.livro{position:relative;aspect-ratio:15.5/23;max-width:100%;width:100%;border-radius:2px 5px 5px 2px;overflow:hidden;
+  background:var(--c-bg);color:var(--c-fg);box-shadow:0 1px 0 rgba(0,0,0,.08),8px 14px 30px -12px rgba(20,10,40,.45);
+  display:flex;flex-direction:column;justify-content:space-between;padding:16% 12% 12%;text-align:center;transition:transform .35s ease}
+.livro::before{content:"";position:absolute;inset:0 auto 0 0;width:7%;background:linear-gradient(90deg,rgba(0,0,0,.28),rgba(255,255,255,.08) 60%,transparent)}
+.livro.foto{padding:0}
+.livro.foto::before{z-index:1}
+.livro img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.livro .t{font-family:var(--f-display);font-size:clamp(1.05rem,2.2vw,1.35rem);line-height:1.08;position:relative}
+.livro .a{font-family:var(--f-mono);font-size:.58rem;letter-spacing:.18em;text-transform:uppercase;opacity:.85;position:relative}
+.livro svg{width:62%;margin:0 auto;position:relative;display:block}
+.proj:hover .livro,.capa-item:hover .livro{transform:rotate(-1.5deg) translateY(-4px)}
+@media (prefers-reduced-motion:reduce){.livro{transition:none}.proj:hover .livro,.capa-item:hover .livro{transform:none}}
+
+/* Capismo */
+.capas{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,190px),1fr));gap:32px 28px}
+.capa-item{display:grid;gap:10px;margin:0}
+.capa-item figcaption{display:grid;gap:2px}
+.capa-item figcaption b{font-family:var(--f-display);font-weight:400;font-size:1.15rem}
+.capa-item figcaption span{font-size:.88rem;color:var(--ink-soft);font-style:italic}
+
+/* Capas completas */
+.sub-h{font-size:1.5rem;font-style:italic;padding-top:8px}
+.completas{display:grid;gap:36px}
+.completa{margin:0;display:grid;gap:10px;min-width:0}
+.completa img{width:100%;height:auto;display:block;border-radius:3px;box-shadow:0 18px 36px -20px rgba(30,20,40,.55)}
+.completa figcaption{display:grid;gap:2px}
+.completa figcaption b{font-family:var(--f-display);font-weight:400;font-size:1.15rem}
+.completa figcaption span{font-size:.88rem;color:var(--ink-soft);font-style:italic}
+
+/* Vídeo de processo sobre a ilustração */
+.processo-box{position:relative;border-radius:3px;overflow:hidden;box-shadow:0 10px 28px -14px rgba(20,10,40,.5)}
+.processo-box img{box-shadow:none;border-radius:0}
+.processo-box video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .35s ease;pointer-events:none;background:var(--paper-2)}
+.processo-box.on video{opacity:1}
+.proc-btn{position:absolute;left:12px;bottom:12px;display:inline-flex;align-items:center;gap:8px;padding:9px 14px;border:0;border-radius:99px;background:rgba(33,28,46,.82);color:#fbf3e6;font-family:var(--f-mono);font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;cursor:pointer;backdrop-filter:blur(4px)}
+.proc-btn:hover{background:var(--accent)}
+.proc-ico{font-size:.7rem}
+@media (prefers-reduced-motion:reduce){.processo-box video{transition:none}}
+
+/* Ilustração: colunas tipo mural, respeitando o formato de cada arte */
+.galeria{columns:2 300px;column-gap:28px}
+.ilu{break-inside:avoid;margin:0 0 28px;display:grid;gap:10px}
+.ilu img{width:100%;height:auto;display:block;border-radius:3px;box-shadow:0 10px 28px -14px rgba(20,10,40,.5)}
+.ilu figcaption{display:grid;gap:2px}
+.ilu figcaption b{font-family:var(--f-display);font-weight:400;font-size:1.15rem}
+.ilu figcaption span{font-size:.88rem;color:var(--ink-soft);font-style:italic}
+
+/* Valores */
+.tabelas{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:32px 48px}
+.tabela{display:grid;gap:14px;align-content:start;min-width:0}
+.tabela h3{font-size:1.5rem;font-style:italic}
+.precos{margin:0;display:grid}
+.precos > div{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding-block:14px;border-bottom:1px dotted var(--rule)}
+.precos dt{display:grid;gap:2px;font-size:1.02rem;min-width:0}
+.precos dt small{font-size:.85rem;color:var(--ink-soft);font-style:italic}
+.precos dd{margin:0;font-family:var(--f-display);font-size:1.45rem;white-space:nowrap;text-align:right;font-variant-numeric:tabular-nums;display:grid}
+.precos dd span{font-family:var(--f-mono);font-size:.62rem;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft)}
+.precos .destaque dd{color:var(--accent)}
+.precos .destaque dt{font-weight:500}
+
+/* Comissões de Natal */
+.natal{background:var(--natal);color:var(--natal-ink);border-radius:6px;padding:clamp(24px,5vw,48px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,220px);gap:clamp(20px,4vw,48px);align-items:center;margin-bottom:56px}
+.natal-txt{display:grid;gap:14px;justify-items:start;min-width:0}
+.natal .label{color:#f2c879}
+.natal h2{font-size:clamp(2.2rem,6vw,3.6rem)}
+.natal h2 em{color:#f2c879}
+.natal p{max-width:40ch;opacity:.92}
+.btn-natal{background:var(--natal-ink);color:var(--natal);margin-top:6px}
+.btn-natal:hover{background:#f2c879}
+.natal-capa{margin:0;display:grid;gap:26px;justify-items:center}
+.natal-par{display:grid;width:100%;max-width:200px}
+.natal-par .livro{transform:rotate(3deg)}
+.natal-par .livro + .livro{transform:rotate(5deg) translateX(-12%) translateY(10px);z-index:1}
+.natal-capa figcaption{font-family:var(--f-mono);font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;opacity:.8;text-align:center}
+@media (max-width:620px){.natal{grid-template-columns:1fr}.natal-capa{max-width:280px;justify-self:center}}
+
+/* Preço por página */
+.por-pagina{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(18px,4vw,40px);align-items:center;padding-block:24px;border-top:2px solid var(--ink);border-bottom:1px solid var(--rule)}
+.pp-preco{display:grid;gap:2px}
+.pp-preco b{font-family:var(--f-display);font-weight:400;font-size:clamp(2rem,6vw,3rem);line-height:1;color:var(--accent);font-variant-numeric:tabular-nums;white-space:nowrap}
+.pp-un{font-family:var(--f-mono);font-size:.75rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-soft)}
+.pp-txt{display:grid;gap:8px;max-width:var(--measure)}
+.pp-neg{font-style:italic;color:var(--ink-soft)}
+.pp-neg span{color:var(--accent);font-style:normal}
+@media (max-width:620px){.por-pagina{grid-template-columns:1fr}}
+
+/* Valor social */
+.social{border:2px solid var(--accent);border-radius:4px;padding:clamp(22px,4vw,36px);display:grid;gap:10px;background:var(--paper-2)}
+.social .label{color:var(--accent)}
+.social-txt{font-family:var(--f-display);font-size:clamp(1.6rem,4vw,2.4rem);line-height:1.15;text-wrap:balance}
+.social-txt em{color:var(--accent)}
+.social p:last-child{color:var(--ink-soft);max-width:var(--measure)}
+
+/* Contato */
+.contatos{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 22px;border-radius:99px;text-decoration:none;font-family:var(--f-mono);font-size:.82rem;letter-spacing:.06em;text-transform:uppercase;transition:transform .2s ease,background .2s ease}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-wa{background:var(--ink);color:var(--paper)}
+.btn-wa:hover{background:var(--accent)}
+.btn-ig{border:1.5px solid var(--ink);color:var(--ink)}
+.btn-ig:hover{border-color:var(--accent);color:var(--accent)}
+.btn:hover{transform:translateY(-2px)}
+@media (prefers-reduced-motion:reduce){.btn,.btn:hover{transition:none;transform:none}}
+.contato-txt{font-family:var(--f-mono);font-size:.78rem;user-select:all}
+
+/* Processo: uma sequência real, por isso numerada */
+.processo{list-style:none;margin:0;padding:0;display:grid;gap:0;counter-reset:etapa;max-width:720px}
+.processo li{counter-increment:etapa;display:grid;grid-template-columns:3.2rem 1fr;gap:4px 16px;padding-block:18px;border-bottom:1px dotted var(--rule)}
+.processo li::before{content:counter(etapa,upper-roman);grid-row:span 2;font-family:var(--f-display);font-style:italic;font-size:1.7rem;color:var(--gilt);line-height:1}
+.processo b{font-family:var(--f-display);font-weight:400;font-size:1.25rem}
+.processo p{color:var(--ink-soft);font-size:.97rem}
+
+/* Colofão / contato */
+.colofao{padding-block:72px 56px;border-top:1px solid var(--rule);text-align:center;display:grid;gap:20px;justify-items:center}
+.colofao h2{font-size:clamp(2rem,5vw,3rem)}
+.colofao h2 em{color:var(--accent)}
+.colofao p{max-width:44ch;color:var(--ink-soft)}
+.email{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:10px}
+.email code{font-family:var(--f-mono);font-size:1rem;padding:10px 14px;border:1px solid var(--rule);border-radius:3px;user-select:all;word-break:break-all}
+.email button{font-family:var(--f-mono);font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;background:var(--ink);color:var(--paper);border:0;border-radius:3px;padding:12px 16px;cursor:pointer}
+.email button:hover{background:var(--accent)}
+.fim{font-family:var(--f-mono);font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-soft);padding-top:24px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="runhead"><span>Larissa C. L.</span><span>diagramação · revisão · capas</span></header>
+
+  <section class="rosto" aria-labelledby="nome">
+    <p class="label kicker">Portfólio editorial</p>
+    <h1 id="nome">Larissa <em>C. L.</em></h1>
+    <p class="sub">Diagramação, revisão, capas e ilustração para autores independentes.</p>
+    <p class="fleuron" aria-hidden="true">❦ ❦ ❦</p>
+  </section>
+
+  <section class="natal" aria-labelledby="h-natal">
+    <div class="natal-txt">
+      <p class="label">Comissões abertas</p>
+      <h2 id="h-natal">Comissões de <em>Natal</em></h2>
+      <p>Capas, ilustrações e diagramação para o seu livro de Natal.</p>
+      <a class="btn btn-natal" href="https://wa.me/5553999454528?text=Oi%2C%20Larissa%21%20Vi%20no%20portf%C3%B3lio%20que%20as%20comiss%C3%B5es%20de%20Natal%20est%C3%A3o%20abertas%20e%20quero%20saber%20mais." target="_blank" rel="noopener">Quero uma comissão de Natal</a>
+    </div>
+    <figure class="natal-capa">
+      <div class="natal-par"><div class="livro foto"><img src="capa-natal.jpg" alt="Capa de Aquecendo o Natal, de Maria Vicente"></div></div>
+      <figcaption>Aquecendo o Natal · Maria Vicente</figcaption>
+    </figure>
+  </section>
+
+  <nav class="sumario" aria-labelledby="sum">
+    <h2 id="sum">Sumário</h2>
+    <ol>
+      <li><a href="#servicos"><span>O que eu faço</span><span>5 serviços</span></a></li>
+      <li><a href="#diagramacao"><span>Diagramação</span><span>11 livros</span></a></li>
+      <li><a href="#capismo"><span>Capismo</span><span>10 capas</span></a></li>
+      <li><a href="#ilustracao"><span>Ilustração</span><span>5 artes</span></a></li>
+      <li><a href="#valores"><span>Valores</span><span>a partir de R$ 50</span></a></li>
+      <li><a href="#processo"><span>Como trabalho</span><span>5 etapas</span></a></li>
+      <li><a href="#contato"><span>Orçamento</span><span>WhatsApp</span></a></li>
+    </ol>
+  </nav>
+
+  <!-- SERVIÇOS -->
+  <section class="cap" id="servicos" aria-labelledby="h-serv">
+    <div class="cap-head">
+      <p class="label">Capítulo I</p>
+      <h2 id="h-serv">O que eu faço</h2>
+      <p class="capitular">Sou escritora e cuido do livro inteiro: texto, miolo, capa e arquivos finais.</p>
+    </div>
+    <div class="servicos">
+      <div class="serv"><h3>Diagramação impressa</h3><p>Miolo pronto para UICLAP, KDP e gráficas.</p></div>
+      <div class="serv"><h3>Ebook</h3><p>EPUB e Kindle com os mesmos detalhes do impresso.</p></div>
+      <div class="serv"><h3>Revisão</h3><p>Ortografia, pontuação e fluidez, sem mudar sua voz.</p></div>
+      <div class="serv"><h3>Ilustração</h3><p>Cenas, personagens e quadrinhos.</p></div>
+      <div class="serv"><h3>Capas</h3><p>Frente, lombada, quarta capa e orelhas.</p></div>
+    </div>
+    <div class="especiais">
+      <h3>Detalhes que posso criar no seu miolo</h3>
+      <ul class="chips">
+        <li>ornamentos temáticos</li><li>capitulares ilustradas</li><li>ícone por narrador</li>
+        <li>abertura de capítulo</li><li>páginas pretas e coloridas</li><li>guardas</li>
+        <li>sumário estilizado</li><li>balões de mensagem</li><li>EPUB com os mesmos ornamentos</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- DIAGRAMAÇÃO -->
+  <section class="cap" id="diagramacao" aria-labelledby="h-diag">
+    <div class="cap-head">
+      <p class="label">Capítulo II</p>
+      <h2 id="h-diag">Diagramação</h2>
+      <p>Cada livro ganha um tema tirado da própria história.</p>
+    </div>
+
+    <div class="projetos">
+      <article class="proj sem-capa">
+        <div class="proj-txt">
+          <p class="label">Revisão + diagramação</p>
+          <h3>A Princesa da Lua</h3>
+          <p class="autor">de Leon Silva</p>
+          <p>Lua que cresce do capítulo 1 ao epílogo, ícone para cada narrador e páginas azul-noite.</p>
+          <dl class="ficha"><dt>Formato</dt><dd>15,5 × 23 cm · UICLAP</dd><dt>Entrega</dt><dd>miolo impresso + ebook</dd><dt>Extras</dt><dd>guardas, sumário estilizado</dd></dl>
+        </div>
+        <figure class="paginas mock">
+            <div class="palco">
+              <div class="item">
+                <div class="aberto"><div class="pg esq"><img src="pg/princesa-3.jpg" alt="" loading="lazy"></div><div class="pg dir"><img src="pg/princesa-1.jpg" alt="" loading="lazy"></div></div>
+                <span class="label">Impresso</span>
+              </div>
+              <div class="item">
+                <div class="leitor"><div class="tela"><img src="pg/princesa-2.jpg" alt="" loading="lazy"></div></div>
+                <span class="label">Ebook</span>
+              </div>
+            </div>
+            <figcaption><span class="sr">Livro aberto com a página azul-noite e a abertura do capítulo um, e leitor digital com o capítulo quinze. </span>Página azul-noite e capítulo 1. No ebook, o capítulo 15.</figcaption>
+          </figure>
+        </article>
+
+      <article class="proj sem-capa">
+        <div class="proj-txt">
+          <p class="label">Revisão + diagramação</p>
+          <h3>A Estrela e o Improvável</h3>
+          <p class="autor">de Leon Silva</p>
+          <p>Lightsticks que acendem a cada capítulo, ícone por narrador e conversas em balões.</p>
+          <dl class="ficha"><dt>Formato</dt><dd>15,5 × 23 cm · UICLAP</dd><dt>Entrega</dt><dd>miolo impresso + ebook</dd><dt>Extras</dt><dd>capitulares, páginas pretas, guardas</dd></dl>
+        </div>
+        <figure class="paginas mock">
+            <div class="palco">
+              <div class="item">
+                <div class="aberto"><div class="pg esq"><img src="pg/estrela-5.jpg" alt="" loading="lazy"></div><div class="pg dir"><img src="pg/estrela-1.jpg" alt="" loading="lazy"></div></div>
+                <span class="label">Impresso</span>
+              </div>
+              <div class="item">
+                <div class="leitor"><div class="tela"><img src="pg/estrela-4.jpg" alt="" loading="lazy"></div></div>
+                <span class="label">Ebook</span>
+              </div>
+            </div>
+            <figcaption><span class="sr">Livro aberto com a página preta de show e a abertura do capítulo um, e leitor digital com conversa em balões. </span>Página de show e capítulo 1. No ebook, a conversa em balões.</figcaption>
+          </figure>
+        </article>
+
+      <article class="proj">
+        <div class="livro foto"><img src="capa-garota.jpg" alt="Capa de A Garota Através da Janela" loading="lazy"></div>
+        <div class="proj-txt">
+          <p class="label">Diagramação</p>
+          <h3>A Garota Através da Janela</h3>
+          <p class="autor">de Lorena Cardoso</p>
+          <p>Janela com borboleta como símbolo, aviso de conteúdo em página preta e página de padrão com objetos da história.</p>
+          <dl class="ficha"><dt>Entrega</dt><dd>livro físico + ebook EPUB</dd><dt>Tema</dt><dd>janela e borboletas</dd><dt>Extras</dt><dd>capa, aviso de conteúdo, página de padrão</dd></dl>
+        </div>
+        <figure class="paginas mock">
+            <div class="palco">
+              <div class="item"><div class="aberto"><div class="pg esq"><img src="pg/ga-aviso-1.jpg" alt="" loading="lazy"></div><div class="pg dir"><img src="pg/ga-aviso-2.jpg" alt="" loading="lazy"></div></div><span class="label">Impresso</span></div>
+              <div class="item"><div class="leitor"><div class="tela"><img src="pg/ga-ebook-1.jpg" alt="" loading="lazy"></div></div><span class="label">Ebook</span></div>
+            </div>
+            <figcaption><span class="sr">Livro aberto com o aviso de conteúdo em página preta, e leitor digital com o capítulo um. </span>Aviso de conteúdo. No ebook, o capítulo 1.</figcaption>
+          </figure>
+          <figure class="paginas mock">
+            <div class="palco">
+              <div class="item"><div class="aberto"><div class="pg esq"><img src="pg/ga-autora-1.jpg" alt="" loading="lazy"></div><div class="pg dir"><img src="pg/ga-autora-2.jpg" alt="" loading="lazy"></div></div><span class="label">Impresso</span></div>
+              <div class="item"><div class="leitor"><div class="tela"><img src="pg/ga-ebook-2.jpg" alt="" loading="lazy"></div></div><span class="label">Ebook</span></div>
+            </div>
+            <figcaption><span class="sr">Livro aberto com a página sobre a autora e a página de padrão de ícones, e leitor digital com um desenho da protagonista. </span>Sobre a autora e página de padrão. No ebook, um desenho da protagonista.</figcaption>
+          </figure>
+        </article>
+
+      <article class="proj sem-capa">
+        <div class="proj-txt">
+          <p class="label">Revisão + ebook</p>
+          <h3>No fim da escuridão! e Recomeços</h3>
+          <p class="autor">de Janaina N. Soares</p>
+          <p>Revisão e ebook de dois livros. Sol nascendo nas aberturas de <i>No fim da escuridão!</i> e tigela restaurada com ouro em <i>Recomeços</i>.</p>
+          <dl class="ficha"><dt>Entrega</dt><dd>ebook EPUB · Kindle</dd><dt>Serviço</dt><dd>revisão + diagramação digital</dd></dl>
+        </div>
+        <figure class="paginas mock">
+            <div class="palco leitores">
+              <div class="item"><div class="leitor"><div class="tela"><img src="pg/ja-esc-2.jpg" alt="" loading="lazy"></div></div><span class="label">No fim da escuridão!</span></div>
+              <div class="item"><div class="leitor"><div class="tela"><img src="pg/ja-esc-1.jpg" alt="" loading="lazy"></div></div><span class="label">No fim da escuridão!</span></div>
+              <div class="item"><div class="leitor"><div class="tela"><img src="pg/ja-rec-1.jpg" alt="" loading="lazy"></div></div><span class="label">Recomeços · prólogo</span></div>
+              <div class="item"><div class="leitor"><div class="tela"><img src="pg/ja-rec-2.jpg" alt="" loading="lazy"></div></div><span class="label">Recomeços · cap. 21</span></div>
+            </div>
+            <figcaption><span class="sr">Quatro leitores digitais com aberturas de capítulo dos dois livros. </span>Capítulos 17 e 20 de <i>No fim da escuridão!</i>. Prólogo e capítulo 21 de <i>Recomeços</i>.</figcaption>
+          </figure>
+        </article>
+
+      <article class="proj sem-capa">
+        <div class="proj-txt">
+          <p class="label">Diagramação</p>
+          <h3>Versículos para momentos difíceis (ou não)</h3>
+          <p class="autor">de Pietra Serafico</p>
+          <p>Devocional com salmos, páginas para escrever, caça-palavras e ilustrações em traço.</p>
+          <dl class="ficha"><dt>Entrega</dt><dd>livro impresso + ebook</dd><dt>Extras</dt><dd>páginas de escrita, caça-palavras, ilustrações em traço</dd></dl>
+        </div>
+          <figure class="paginas mock">
+            <div class="palco">
+              <div class="item"><div class="aberto"><div class="pg esq"><img src="pg/vs-salmo-1.jpg" alt="" loading="lazy"></div><div class="pg dir"><img src="pg/vs-salmo-2.jpg" alt="" loading="lazy"></div></div><span class="label">Impresso</span></div>
+              <div class="item"><div class="leitor"><div class="tela"><img src="pg/vs-ebook.jpg" alt="" loading="lazy"></div></div><span class="label">Ebook</span></div>
+            </div>
+            <figcaption><span class="sr">Livro aberto com o Salmo 138 e a página de escrita Meu momento, e leitor digital com o caça-palavras. </span>Salmo 138 e página de escrita. No ebook, o caça-palavras.</figcaption>
+          </figure>
+      </article>
+
+      <article class="proj sem-capa">
+        <div class="proj-txt">
+          <p class="label">Diagramação</p>
+          <h3>Está na hora de dormir</h3>
+          <p class="autor">de Pietra Serafico</p>
+          <p>Poesia com títulos em letra de mão e ilustrações em traço contínuo.</p>
+          <dl class="ficha"><dt>Gênero</dt><dd>poesia</dd><dt>Entrega</dt><dd>livro impresso + ebook</dd></dl>
+        </div>
+          <figure class="paginas mock">
+            <div class="palco">
+              <div class="item"><div class="aberto"><div class="pg esq"><img src="pg/po-b-2.jpg" alt="" loading="lazy"></div><div class="pg dir"><img src="pg/po-b-3.jpg" alt="" loading="lazy"></div></div><span class="label">Impresso</span></div>
+              <div class="item"><div class="leitor"><div class="tela"><img src="pg/po-ebook.jpg" alt="" loading="lazy"></div></div><span class="label">Ebook</span></div>
+            </div>
+            <figcaption><span class="sr">Livro aberto com os poemas Única e Submundo ilustrados em traço, e leitor digital com o poema Filha deles. </span>Poemas "Única" e "Submundo". No ebook, "Filha deles".</figcaption>
+          </figure>
+      </article>
+
+      <article class="proj com-leitor">
+        <div class="proj-txt">
+          <p class="label">Revisão + ebook</p>
+          <h3>Dançando nas Nuvens</h3>
+          <p class="autor">de Fernanda Frankka</p>
+          <p>Capítulos abertos como ingressos de show, com fila e assento. Conversas em balões e capitulares com estrela.</p>
+          <dl class="ficha"><dt>Entrega</dt><dd>ebook EPUB</dd><dt>Extras</dt><dd>ingresso por capítulo, balões de mensagem</dd></dl>
+        </div>
+        <figure class="leitor-solo">
+          <div class="leitor"><div class="tela"><img src="pg/dn-1.jpg" alt="Abertura do capítulo 4 em forma de ingresso de show, com conversa em balões" loading="lazy"></div></div>
+          <figcaption class="label">Capítulo 4</figcaption>
+        </figure>
+      </article>
+
+      <article class="proj com-leitor">
+        <div class="proj-txt">
+          <p class="label">Revisão + diagramação</p>
+          <h3>As Aventuras de Stephany e Luana</h3>
+          <p class="autor">de Stephany Freitas</p>
+          <p>Livro infantojuvenil com ícones de amizade e estrelas, capitular em letra de mão e fichas de personagem.</p>
+          <dl class="ficha"><dt>Entrega</dt><dd>impresso 14 × 21 + ebook EPUB</dd><dt>Extras</dt><dd>ícones, fichas de personagem</dd></dl>
+        </div>
+        <figure class="leitor-solo">
+          <div class="leitor"><div class="tela"><img src="pg/sl-2.jpg" alt="Abertura do capítulo Uma Nova Amizade com corações, estrela e ficha da personagem Eduarda" loading="lazy"></div></div>
+          <figcaption class="label">Uma Nova Amizade</figcaption>
+        </figure>
+      </article>
+
+      <article class="proj">
+        <div class="livro foto"><img src="capa-escolhida.jpg" alt="Capa de A Escolhida das Sombras" loading="lazy"></div>
+        <div class="proj-txt">
+          <p class="label">Meu livro · diagramação</p>
+          <h3>A Escolhida das Sombras</h3>
+          <p class="autor">de minha autoria</p>
+          <p>Medalhão e runas em cada capítulo, documentos da história com visual próprio, mapa e páginas pretas.</p>
+          <dl class="ficha"><dt>Formato</dt><dd>impresso · UICLAP + ebook EPUB</dd><dt>Série</dt><dd>Herança dos Umbrálios, livro 1</dd><dt>Extras</dt><dd>mapa, sumário estilizado, guia do idioma umbrálio</dd></dl>
+        </div>
+        <figure class="paginas mock">
+            <div class="palco">
+              <div class="item">
+                <div class="aberto"><div class="pg esq"><img src="pg/esc-diario-1.jpg" alt="" loading="lazy"></div><div class="pg dir"><img src="pg/esc-diario-2.jpg" alt="" loading="lazy"></div></div>
+                <span class="label">Impresso</span>
+              </div>
+              <div class="item">
+                <div class="leitor"><div class="tela"><img src="pg/esc-ebook-2.jpg" alt="" loading="lazy"></div></div>
+                <span class="label">Ebook</span>
+              </div>
+            </div>
+            <figcaption><span class="sr">Livro aberto com a abertura do capítulo Diário de Helena, e leitor digital com os Fragmentos do Códice dos Guardiões. </span>Capítulo 4 com diário. No ebook, o arquivo confidencial.</figcaption>
+          </figure>
+        </article>
+
+      <article class="proj">
+        <div class="livro foto"><img src="capa-vazio.jpg" alt="Capa de O Vazio Estrelado" loading="lazy"></div>
+        <div class="proj-txt">
+          <p class="label">Meu livro · diagramação</p>
+          <h3>O Vazio Estrelado</h3>
+          <p class="autor">de minha autoria</p>
+          <p>Atos com páginas pretas e um objeto da história desenhado em cada capítulo.</p>
+          <dl class="ficha"><dt>Entrega</dt><dd>livro impresso</dd><dt>Gênero</dt><dd>fantasia de cura</dd><dt>Extras</dt><dd>guardas, aberturas de ato, capitulares</dd></dl>
+        </div>
+        <figure class="paginas mock">
+            <div class="palco so-impresso">
+              <div class="item"><div class="aberto"><div class="pg esq"><img src="pg/vz-ato-1.jpg" alt="" loading="lazy"></div><div class="pg dir"><img src="pg/vz-ato-2.jpg" alt="" loading="lazy"></div></div><span class="label">Abertura do Ato 1</span></div>
+              <div class="item"><div class="aberto"><div class="pg esq"><img src="pg/vz-39-1.jpg" alt="" loading="lazy"></div><div class="pg dir"><img src="pg/vz-39-2.jpg" alt="" loading="lazy"></div></div><span class="label">Capítulo 39</span></div>
+            </div>
+            <figcaption><span class="sr">Dois livros abertos: a abertura do Ato 1 com a nave e o capítulo um, e o capítulo 39 com uma árvore ilustrada. </span>Abertura do Ato 1 e capítulo 39 com ilustração no texto.</figcaption>
+          </figure>
+        </article>
+    </div>
+  </section>
+
+  <!-- CAPISMO -->
+  <section class="cap" id="capismo" aria-labelledby="h-cap">
+    <div class="cap-head">
+      <p class="label">Capítulo III</p>
+      <h2 id="h-cap">Capismo</h2>
+      <p>Capas para autores, antologias e para os meus livros.</p>
+    </div>
+    <div class="capas">
+      <figure class="capa-item">
+        <div class="livro foto"><img src="capa-princesa-escolhida.jpg" alt="Capa de A Princesa Escolhida, de Florence" loading="lazy"></div>
+        <figcaption><b>A Princesa Escolhida</b><span>capa · Florence</span></figcaption>
+      </figure>
+      <figure class="capa-item">
+        <div class="livro foto"><img src="capa-amor.jpg" alt="Capa de Amor Verdadeiro, de Lucas Vini" loading="lazy"></div>
+        <figcaption><b>Amor Verdadeiro</b><span>ilustração e capa · Lucas Vini</span></figcaption>
+      </figure>
+      <figure class="capa-item">
+        <div class="livro foto"><img src="capa-natal.jpg" alt="Capa de Aquecendo o Natal, de Maria Vicente" loading="lazy"></div>
+        <figcaption><b>Aquecendo o Natal</b><span>ilustração e capa · Maria Vicente</span></figcaption>
+      </figure>
+      <figure class="capa-item">
+        <div class="livro foto"><img src="capa-garota.jpg" alt="Capa de A Garota Através da Janela" loading="lazy"></div>
+        <figcaption><b>A Garota Através da Janela</b><span>ilustração e capa · L. Cardoso</span></figcaption>
+      </figure>
+      <figure class="capa-item">
+        <div class="livro foto"><img src="capa-capivaras.jpg" alt="Capa de Capivaras · Antologia" loading="lazy"></div>
+        <figcaption><b>Capivaras · Antologia</b><span>ilustração e capa · antologia</span></figcaption>
+      </figure>
+      <figure class="capa-item">
+        <div class="livro foto"><img src="capa-escolhida.jpg" alt="Capa de A Escolhida das Sombras" loading="lazy"></div>
+        <figcaption><b>A Escolhida das Sombras</b><span>capa e lettering · Jade por @drawikky</span></figcaption>
+      </figure>
+      <figure class="capa-item">
+        <div class="livro foto"><img src="capa-vazio.jpg" alt="Capa de O Vazio Estrelado" loading="lazy"></div>
+        <figcaption><b>O Vazio Estrelado</b><span>capa e lettering · fundo por @bonnway</span></figcaption>
+      </figure>
+    </div>
+  
+    <h3 class="sub-h">Capas completas para impresso</h3>
+    <div class="completas">
+      <figure class="completa">
+        <img src="completa-garota.jpg" alt="Capa completa de A Garota Através da Janela com orelhas, quarta capa, lombada e frente">
+        <figcaption><b>A Garota Através da Janela</b><span>orelhas, quarta capa, lombada e frente · L. Cardoso</span></figcaption>
+      </figure>
+      <figure class="completa">
+        <img src="completa-escolhida.jpg" alt="Capa completa de A Escolhida das Sombras com orelhas, quarta capa, lombada e frente">
+        <figcaption><b>A Escolhida das Sombras</b><span>orelhas, quarta capa, lombada e frente · Jade por @drawikky</span></figcaption>
+      </figure>
+      <figure class="completa">
+        <img src="completa-primavera.jpg" alt="Capa completa de O Mistério da Primavera com orelhas, quarta capa, lombada e frente">
+        <figcaption><b>O Mistério da Primavera</b><span>orelhas, quarta capa, lombada e frente</span></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ILUSTRAÇÃO -->
+  <section class="cap" id="ilustracao" aria-labelledby="h-ilu">
+    <div class="cap-head">
+      <p class="label">Capítulo IV</p>
+      <h2 id="h-ilu">Ilustração</h2>
+      <p>Cenas e personagens feitos por mim.</p>
+    </div>
+    <div class="galeria">
+      <figure class="ilu">
+        <div class="processo-box" id="proc-casal">
+          <img src="ilustra-5.jpg" alt="Casal abraçado: um rapaz loiro de camisa azul-clara e uma moça de cabelos castanhos longos" loading="lazy">
+          <video src="processo-casal.mp4" muted loop playsinline preload="metadata" aria-label="Vídeo do processo da ilustração, do esboço à arte final"></video>
+          <button type="button" class="proc-btn" aria-pressed="false"><span class="proc-ico" aria-hidden="true">▶</span><span class="proc-txt">Ver o processo</span></button>
+        </div>
+        <figcaption><b>Ilustração de casal</b><span>para a autora Miriam Silva · <span class="proc-dica">passe o mouse para ver o processo</span></span></figcaption>
+      </figure>
+      <figure class="ilu">
+        <img src="ilustra-1.jpg" alt="Duas meninas brincam com farinha no quintal ao anoitecer enquanto a avó observa da janela" loading="lazy">
+        <figcaption><b>O Vazio Estrelado</b><span>cena do quintal</span></figcaption>
+      </figure>
+      <figure class="ilu">
+        <img src="ilustra-2.jpg" alt="Duas garotas observam um céu cheio de constelações, uma com um caderno e um telescópio" loading="lazy">
+        <figcaption><b>O Vazio Estrelado</b><span>cena das constelações</span></figcaption>
+      </figure>
+      <figure class="ilu">
+        <img src="ilustra-3.jpg" alt="Duas crianças sentadas nas raízes de uma grande árvore, com o título O Vazio Estrelado" loading="lazy">
+        <figcaption><b>O Vazio Estrelado</b><span>arte especial com título</span></figcaption>
+      </figure>
+      <figure class="ilu">
+        <img src="ilustra-4.jpg" alt="Página em quadrinhos de uma garota ruiva presa, lembrando de quando era princesa" loading="lazy">
+        <figcaption><b>Página em quadrinhos</b><span>para livro inédito de outra autora</span></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- VALORES -->
+  <section class="cap" id="valores" aria-labelledby="h-val">
+    <div class="cap-head">
+      <p class="label">Capítulo V</p>
+      <h2 id="h-val">Valores</h2>
+      <p>Para livros de até 300 páginas. O valor final depende do projeto.</p>
+    </div>
+    <div class="por-pagina">
+      <div class="pp-preco"><span class="label">Diagramação</span><b>R$ 0,20 a 0,30</b><span class="pp-un">por página</span></div>
+      <div class="pp-txt">
+        <p>Esse é o meu valor comum. Já inclui pequenas ilustrações nos capítulos, como capitulares e separadores.</p>
+        <p class="pp-neg">Se o livro tiver muitas páginas e o valor ficar alto, tudo é negociável <span aria-hidden="true">♥</span></p>
+      </div>
+    </div>
+    <div class="tabelas">
+      <div class="tabela">
+        <h3>Diagramação</h3>
+        <dl class="precos">
+          <div><dt>Ebook simples<small>EPUB e Kindle, sumário navegável</small></dt><dd><span>a partir de</span>R$ 50</dd></div>
+          <div><dt>Ebook com detalhes<small>ornamentos temáticos, capitulares, aberturas</small></dt><dd><span>a partir de</span>R$ 120</dd></div>
+          <div class="destaque"><dt>Impresso + ebook<small>miolo para UICLAP ou KDP e ebook, com o mesmo tema</small></dt><dd><span>a partir de</span>R$ 150</dd></div>
+        </dl>
+      </div>
+      <div class="tabela">
+        <h3>Capas, ilustração e revisão</h3>
+        <dl class="precos">
+          <div><dt>Capa para ebook<small>frente com ilustração e estilo</small></dt><dd><span>a partir de</span>R$ 100</dd></div>
+          <div><dt>Capa completa para impresso<small>frente, lombada e quarta capa</small></dt><dd><span>a partir de</span>R$ 150</dd></div>
+          <div><dt>Ilustração<small>cena ou personagem</small></dt><dd><span>de</span>R$ 100 a 150</dd></div>
+          <div><dt>Revisão</dt><dd><span>valor</span>a combinar</dd></div>
+          <div class="destaque"><dt>Livro completo<small>impresso + ebook + capa completa</small></dt><dd><span>a partir de</span>R$ 250</dd></div>
+        </dl>
+      </div>
+    </div>
+    <aside class="social" aria-label="Valores sociais">
+      <p class="label">Valor social</p>
+      <p class="social-txt">Todos os serviços podem ter <em>valor social</em> ou ser <em>gratuitos</em>.</p>
+      <p>Depende da minha agenda e da situação de cada autor. É só conversar.</p>
+    </aside>
+  </section>
+
+  <!-- PROCESSO -->
+  <section class="cap" id="processo" aria-labelledby="h-proc">
+    <div class="cap-head">
+      <p class="label">Capítulo VI</p>
+      <h2 id="h-proc">Como trabalho</h2>
+    </div>
+    <ol class="processo">
+      <li><b>Conversa sobre o livro</b><p>Gênero, formato e onde vai publicar.</p></li>
+      <li><b>Revisão do texto</b><p>Se contratada, vem antes da diagramação.</p></li>
+      <li><b>Tema e prévia</b><p>Proponho o tema e envio uma prévia.</p></li>
+      <li><b>Diagramação completa</b><p>Diagramo o livro e você revisa as provas.</p></li>
+      <li><b>Arquivos finais</b><p>Miolo para a gráfica e EPUB para as lojas.</p></li>
+    </ol>
+  </section>
+
+  <!-- CONTATO -->
+  <footer class="colofao" id="contato">
+    <p class="fleuron" aria-hidden="true">❦</p>
+    <h2>Vamos dar forma ao <em>seu livro</em>?</h2>
+    <p>Me conta o gênero, as páginas e o formato. Respondo com um orçamento.</p>
+    <div class="contatos">
+      <a class="btn btn-wa" href="https://wa.me/5553999454528?text=Oi%2C%20Larissa%21%20Vi%20seu%20portf%C3%B3lio%20e%20gostaria%20de%20fazer%20um%20or%C3%A7amento." target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7a2.8 2.8 0 0 0 1.8-1.3 2.3 2.3 0 0 0 .2-1.3c-.1-.1-.2-.2-.5-.3z"/></svg>
+        <span>Chamar no WhatsApp</span>
+      </a>
+      <a class="btn btn-ig" href="https://instagram.com/autora_larissacl" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg>
+        <span>Seguir no Instagram</span>
+      </a>
+    </div>
+    <p class="contato-txt">WhatsApp +55 53 99945-4528 · Instagram @autora_larissacl</p>
+    <p class="fim">Larissa C. L. · diagramação, revisão e capas</p>
+  </footer>
+</div>
+
+<script>
+(function(){
+  var box=document.getElementById('proc-casal'); if(!box) return;
+  var v=box.querySelector('video'), b=box.querySelector('.proc-btn'), txt=box.querySelector('.proc-txt'), ico=box.querySelector('.proc-ico');
+  var hover=window.matchMedia && matchMedia('(hover:hover) and (pointer:fine)').matches;
+  var calmo=window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var dica=document.querySelector('.proc-dica');
+  if(dica && (!hover || calmo)) dica.textContent='toque no botão para ver o processo';
+  function liga(){ box.classList.add('on'); b.setAttribute('aria-pressed','true'); txt.textContent='Ver a arte final'; ico.textContent='■'; try{ v.currentTime=0; var p=v.play(); if(p&&p.catch) p.catch(function(){}); }catch(e){} }
+  function desliga(){ box.classList.remove('on'); b.setAttribute('aria-pressed','false'); txt.textContent='Ver o processo'; ico.textContent='▶'; try{ v.pause(); }catch(e){} }
+  b.addEventListener('click',function(e){ e.stopPropagation(); box.classList.contains('on')?desliga():liga(); });
+  if(hover && !calmo){ box.addEventListener('mouseenter',liga); box.addEventListener('mouseleave',desliga); }
+})();
+</script>
+</body>
+</html>
